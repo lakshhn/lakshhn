@@ -43,15 +43,19 @@ Most of my time goes into UAV flight stacks, GPS-denied navigation, onboard comp
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </div>
 
-### `// Projects & Work`
+### `// Projects`
 
 | Project | Area | Details | Stack |
 | :--- | :--- | :--- | :--- |
 | **[Aerothon-2026](https://github.com/lakshhn/Aerothon-2026)** | Autonomous UAV | Simulation, onboard perception & 8-phase FSM flight stack for SAEINDIA AeroTHON 2026 | `Python` `ROS` `Gazebo` `OpenCV` |
-| **[PerceptionMetrics](https://github.com/lakshhn/PerceptionMetrics)** | Computer Vision | Evaluation toolkit for object detection & segmentation models across sensor modalities and datasets | `Python` `PyTorch` `CV` |
-| **[ArduPilot](https://github.com/lakshhn/ardupilot)** | Avionics & Flight Control | Working with ArduCopter / ArduPlane flight control & SITL simulation | `C++` `Python` `MAVLink` |
-| **GPS-Denied Nav & AMR** | Autonomy & Navigation | Vision/LiDAR navigation, custom Gazebo plugins, and ROS mobile robot mapping | `ROS` `Gazebo` `C++` `Python` |
-| **Robotic Arm & Smart Display** | Hardware & Embedded | Camera-guided robotic arm bringup on Raspberry Pi and STM32 display firmware | `Python` `OpenCV` `STM32` `RPi` |
+
+### `// Open Source Contributions`
+
+| Repository | Area | Details | Stack |
+| :--- | :--- | :--- | :--- |
+| **[ardupilot](https://github.com/lakshhn/ardupilot)** | Avionics & Flight Control | Fork & PR contributions to ArduPilot (`ArduCopter`, `ArduPlane`, `ArduRover`, `ArduSub`) | `C++` `Python` `MAVLink` |
+| **[PerceptionMetrics](https://github.com/lakshhn/PerceptionMetrics)** | Computer Vision | Fork & PR contributions to object detection & segmentation evaluation toolkit | `Python` `PyTorch` `CV` |
+| **[datumaro](https://github.com/lakshhn/datumaro)** | Computer Vision | Fork of the dataset management framework for CV datasets | `Python` `CV` |
 
 <br />
 
