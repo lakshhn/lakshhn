@@ -144,7 +144,7 @@
     <!-- Hero Typography -->
     <text x="58" y="128" class="title">LAKSHAY NARANG</text>
     <rect x="58" y="142" width="180" height="3" rx="1.5" fill="url(#accentGrad)" filter="url(#glow)"/>
-    <text x="58" y="172" class="subtitle">AUTONOMOUS SYSTEMS  •  CREATIVE UI  •  COMPUTER VISION</text>
+    <text x="58" y="172" class="subtitle">ROBOTICS  •  AVIONICS  •  AUTONOMOUS UAVS</text>
 
     <!-- Bottom Telemetry Scanline -->
     <rect x="0" y="253" width="900" height="3" fill="#0f172a"/>

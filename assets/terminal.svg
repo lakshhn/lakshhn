@@ -44,19 +44,19 @@
   </text>
 
   <text x="24" y="88" class="mono">
-    <tspan class="key">"role"</tspan><tspan class="val">:       </tspan><tspan class="accent">"Autonomous Systems &amp; Creative Frontend Engineer"</tspan>
+    <tspan class="key">"focus"</tspan><tspan class="val">:        </tspan><tspan class="accent">"Robotics, Avionics &amp; Autonomous UAVs"</tspan>
   </text>
   <text x="24" y="112" class="mono">
-    <tspan class="key">"education"</tspan><tspan class="val">:  </tspan><tspan class="val">"B.Tech @ PDPM IIITDM Jabalpur (2025 – Present)"</tspan>
+    <tspan class="key">"college"</tspan><tspan class="val">:      </tspan><tspan class="val">"B.Tech @ PDPM IIITDM Jabalpur (2025 – Present)"</tspan>
   </text>
   <text x="24" y="136" class="mono">
-    <tspan class="key">"building"</tspan><tspan class="val">:   </tspan><tspan class="val">"UAV Flight Stacks • GPS-Denied Nav • Motion-Driven React UI"</tspan>
+    <tspan class="key">"building"</tspan><tspan class="val">:     </tspan><tspan class="val">"UAV Flight Stacks • GPS-Denied Nav • ROS &amp; Embedded"</tspan>
   </text>
   <text x="24" y="160" class="mono">
-    <tspan class="key">"milestones"</tspan><tspan class="val">: </tspan><tspan class="val">"SAEINDIA AeroTHON '26 • IIT Bombay Techfest (Boeing)"</tspan>
+    <tspan class="key">"competitions"</tspan><tspan class="val">: </tspan><tspan class="val">"SAEINDIA AeroTHON 2026 • IIT Bombay Techfest (Boeing)"</tspan>
   </text>
   <text x="24" y="184" class="mono">
-    <tspan class="key">"motto"</tspan><tspan class="val">:      </tspan><tspan class="accent">"Engineering things that fly, see, and feel alive."</tspan>
+    <tspan class="key">"tools"</tspan><tspan class="val">:        </tspan><tspan class="accent">"C++ • Python • ROS • Gazebo • ArduPilot • STM32"</tspan>
   </text>
 
   <text x="24" y="206" class="mono">
