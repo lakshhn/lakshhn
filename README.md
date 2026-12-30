@@ -47,15 +47,17 @@ Most of my time goes into UAV flight stacks, GPS-denied navigation, onboard comp
 
 | Project | Area | Details | Stack |
 | :--- | :--- | :--- | :--- |
+| **[grasp-pilot](https://github.com/lakshhn/grasp-pilot)** | Manipulation & Vision | Eye-in-hand perception (`32 ms`), Visual-SAC centering & 5-phase S-curve grasping on a 6-DOF Hiwonder ArmPi FPV — `12/12` live picks | `Python` `PyTorch` `OpenCV` `SAC` |
 | **[Aerothon-2026](https://github.com/lakshhn/Aerothon-2026)** | Autonomous UAV | Simulation, onboard perception & 8-phase FSM flight stack for SAEINDIA AeroTHON 2026 | `Python` `ROS` `Gazebo` `OpenCV` |
 
 ### `// Open Source Contributions`
 
-| Repository | Area | Details | Stack |
+| Repository | Status | Details | Stack |
 | :--- | :--- | :--- | :--- |
-| **[ardupilot](https://github.com/lakshhn/ardupilot)** | Avionics & Flight Control | Fork & PR contributions to ArduPilot (`ArduCopter`, `ArduPlane`, `ArduRover`, `ArduSub`) | `C++` `Python` `MAVLink` |
-| **[PerceptionMetrics](https://github.com/lakshhn/PerceptionMetrics)** | Computer Vision | Fork & PR contributions to object detection & segmentation evaluation toolkit | `Python` `PyTorch` `CV` |
-| **[datumaro](https://github.com/lakshhn/datumaro)** | Computer Vision | Fork of the dataset management framework for CV datasets | `Python` `CV` |
+| **[JdeRobot/PerceptionMetrics](https://github.com/JdeRobot/PerceptionMetrics)** | ![Merged](https://img.shields.io/badge/Merged-1%20PR-8957e5?style=flat-square) ![Open](https://img.shields.io/badge/Open-2%20PRs-238636?style=flat-square) | **Merged:** [PR #726](https://github.com/JdeRobot/PerceptionMetrics/pull/726) (stub `torch.cuda.device_count` to `0` in test conftest)<br/>**Open:** [#761](https://github.com/JdeRobot/PerceptionMetrics/pull/761), [#758](https://github.com/JdeRobot/PerceptionMetrics/pull/758) | `Python` `PyTorch` `CV` |
+| **[ArduPilot/ardupilot](https://github.com/ArduPilot/ardupilot)** | ![Open](https://img.shields.io/badge/Open-7%20PRs-238636?style=flat-square) | Arming safety, SmartRTL, AHRS accel selection, EFI fuel math & ArduSub autotests ([#35930](https://github.com/ArduPilot/ardupilot/pull/35930), [#35889](https://github.com/ArduPilot/ardupilot/pull/35889), [#35755](https://github.com/ArduPilot/ardupilot/pull/35755), [#35742](https://github.com/ArduPilot/ardupilot/pull/35742), [#35704](https://github.com/ArduPilot/ardupilot/pull/35704), [#35642](https://github.com/ArduPilot/ardupilot/pull/35642), [#35641](https://github.com/ArduPilot/ardupilot/pull/35641)) | `C++` `Python` `MAVLink` |
+| **[opencv/opencv](https://github.com/opencv/opencv)** | ![Open](https://img.shields.io/badge/Open-1%20PR-238636?style=flat-square) | [PR #31782](https://github.com/opencv/opencv/pull/31782) — fix use-after-free in `cv2.redirectError` (Python bindings) | `C++` `Python` `CV` |
+| **[open-edge-platform/datumaro](https://github.com/open-edge-platform/datumaro)** | ![Open](https://img.shields.io/badge/Open-1%20PR-238636?style=flat-square) | [PR #2303](https://github.com/open-edge-platform/datumaro/pull/2303) — NDR feature state caching & kept ID dump support | `Python` `CV` |
 
 <br />
 
