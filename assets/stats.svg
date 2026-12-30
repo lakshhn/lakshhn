@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 176" width="820" height="176" role="img" aria-label="GitHub snapshot for lakshhn">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="lineAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f5d4"/>
+      <stop offset="55%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .val { font-size: 28px; font-weight: 700; fill: #f8fafc; }
+    .lbl { font-size: 11.5px; fill: #94a3b8; }
+    .hdr { font-size: 12px; font-weight: 600; fill: #38bdf8; letter-spacing: 0.4px; }
+    .sub { font-size: 11px; fill: #64748b; }
+    .bar-lbl { font-size: 11.5px; fill: #cbd5e1; }
+    @keyframes fadePulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    .live { animation: fadePulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <rect x="1" y="1" width="818" height="174" rx="12" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.4"/>
+  <rect x="1" y="1" width="818" height="3" rx="1.5" fill="url(#lineAccent)"/>
+
+  <!-- Header -->
+  <circle cx="24" cy="28" r="4" fill="#34d399" class="live"/>
+  <text x="36" y="32" class="sans hdr">GitHub snapshot · @lakshhn</text>
+  <text x="796" y="32" text-anchor="end" class="mono sub">member since Sep 2025 · static SVG (zero downtime)</text>
+  <line x1="20" y1="46" x2="800" y2="46" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Left 4 metrics -->
+  <g transform="translate(26, 62)">
+    <text x="0" y="28" class="sans val">11</text>
+    <text x="0" y="47" class="sans lbl">Public repos</text>
+
+    <text x="128" y="28" class="sans val" fill="#a78bfa">2</text>
+    <text x="128" y="47" class="sans lbl">Merged PRs</text>
+
+    <text x="246" y="28" class="sans val" fill="#34d399">11</text>
+    <text x="246" y="47" class="sans lbl">Open upstream PRs</text>
+
+    <text x="394" y="28" class="sans val" fill="#38bdf8">4</text>
+    <text x="394" y="47" class="sans lbl">Active OSS orgs</text>
+
+    <line x1="0" y1="68" x2="490" y2="68" stroke="#1e293b" stroke-width="1"/>
+    <text x="0" y="88" class="mono sub">ArduPilot (7) · JdeRobot (3) · OpenCV (1) · Datumaro (1)</text>
+  </g>
+
+  <!-- Vertical divider -->
+  <line x1="546" y1="60" x2="546" y2="156" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Right primary repo languages (owned non-fork repos via GitHub API) -->
+  <g transform="translate(568, 66)">
+    <text x="0" y="10" class="sans hdr">Owned repo languages</text>
+
+    <rect x="0" y="26" width="226" height="9" rx="4.5" fill="#1e293b"/>
+    <rect x="0" y="26" width="113" height="9" rx="4.5" fill="#38bdf8"/>
+    <rect x="113" y="26" width="113" height="9" rx="4.5" fill="#facc15"/>
+
+    <circle cx="6" cy="54" r="4" fill="#38bdf8"/>
+    <text x="16" y="58" class="mono bar-lbl">Python</text>
+    <text x="226" y="58" text-anchor="end" class="mono sub">50% (2 repos)</text>
+
+    <circle cx="6" cy="78" r="4" fill="#facc15"/>
+    <text x="16" y="82" class="mono bar-lbl">JavaScript</text>
+    <text x="226" y="82" text-anchor="end" class="mono sub">50% (2 repos)</text>
+  </g>
+</svg>

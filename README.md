@@ -6,7 +6,7 @@
   <br />
 
   <!-- Animated Typing Taglines -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Robotics%2C+Avionics+%26+Autonomous+UAVs;GPS-Denied+Navigation+%26+Flight+Stacks;Computer+Vision%2C+ROS+%26+Embedded+Systems;B.Tech+%40+IIITDM+Jabalpur+%7C+AeroTHON+2026" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Robotics%2C+Avionics+%26+Autonomous+UAVs;GPS-Denied+Navigation+%26+Flight+Stacks;Computer+Vision%2C+ROS+%26+Embedded+Systems;B.Tech+%40+IIITDM+Jabalpur+%7C+AeroTHON+2026" alt="Typing SVG" />
 
   <br /><br />
 
@@ -27,14 +27,14 @@
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </div>
 
-### `// About Me`
+## About me
 
 I'm **Lakshay Narang**, a B.Tech student at **PDPM IIITDM Jabalpur** working on **robotics, avionics, and autonomous aerial systems**.
 
 Most of my time goes into UAV flight stacks, GPS-denied navigation, onboard computer vision, and getting hardware to behave reliably outside simulation.
 
 <div align="center">
-  <img src="./assets/terminal.svg" width="92%" alt="Lakshay Narang Terminal Card" />
+  <img src="./assets/terminal.svg" width="94%" alt="Lakshay Narang Terminal Card" />
 </div>
 
 <br />
@@ -43,14 +43,14 @@ Most of my time goes into UAV flight stacks, GPS-denied navigation, onboard comp
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </div>
 
-### `// Projects`
+## Projects
 
 | Project | Area | Details | Stack |
 | :--- | :--- | :--- | :--- |
 | **[grasp-pilot](https://github.com/lakshhn/grasp-pilot)** | Manipulation & Vision | Eye-in-hand perception (`32 ms`), Visual-SAC centering & 5-phase S-curve grasping on a 6-DOF Hiwonder ArmPi FPV — `12/12` live picks | `Python` `PyTorch` `OpenCV` `SAC` |
 | **[Aerothon-2026](https://github.com/lakshhn/Aerothon-2026)** | Autonomous UAV | Simulation, onboard perception & 8-phase FSM flight stack for SAEINDIA AeroTHON 2026 | `Python` `ROS` `Gazebo` `OpenCV` |
 
-### `// Open Source Contributions`
+## Open source contributions
 
 | Repository | Status | Details | Stack |
 | :--- | :--- | :--- | :--- |
@@ -65,7 +65,7 @@ Most of my time goes into UAV flight stacks, GPS-denied navigation, onboard comp
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </div>
 
-### `// Tech Stack`
+## Tech stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=cpp,py,ros,opencv,pytorch,raspberrypi,arduino,linux,git,github,vscode&perline=11&theme=dark" alt="Tech Stack" />
@@ -77,17 +77,16 @@ Most of my time goes into UAV flight stacks, GPS-denied navigation, onboard comp
   <img src="./assets/divider.svg" width="100%" alt="divider" />
 </div>
 
-### `// GitHub Stats`
+## GitHub activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lakshhn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=38bdf8&icon_color=00f5d4&count_private=true" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshhn&theme=tokyonight&hide_border=true&background=090d16&ring=00f5d4&fire=38bdf8&currStreakLabel=818cf8" height="175" alt="GitHub Streak" />
+  <img src="./assets/stats.svg" width="96%" alt="GitHub Snapshot for lakshhn" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lakshhn&layout=compact&theme=tokyonight&hide_border=true&bg_color=090d16&title_color=38bdf8" alt="Top Languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lakshhn&theme=tokyonight&hide_border=true&background=090d16&ring=00f5d4&fire=38bdf8&currStreakLabel=818cf8" height="175" alt="GitHub Streak" />
 </div>
 
 <br />
